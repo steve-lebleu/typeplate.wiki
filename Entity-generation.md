@@ -1,5 +1,3 @@
-# Entity generation
-
 The boilerplate provides [rsgen](https://github.com/konfer-be/rsgen), a small cli tool which can be work as entity generator. The tool is installed by default in your node runtime.
 
 ## > Why ?
