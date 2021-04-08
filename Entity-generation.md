@@ -61,7 +61,6 @@ Your module has been generated, according to the previous example you can find t
 
 Generated files contains only basic features and some parts must be filled by yourself :
 
-* **Proxy-router** must be updated with the created router. 
 * **Model** is filled with a primary auto-incremented id, and date system columns. Fill it with your columns and relations.
 * **Validation rules** are created but empty by default. Fill it with your rules.
 * **Tests e2e** will be improved with your use cases.
