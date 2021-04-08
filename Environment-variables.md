@@ -3,6 +3,7 @@
 | ------------ | ----------- | ----------- | ----------- | ---------- |
 | API_VERSION  | Current version of your API | string | v1 | false
 | **AUTHORIZED**   | Allowed client hosts | string | / | true
+| CDN | Content Delivery Network URL | string | / | false
 | CONTENT_TYPE | Supported Content-Type | string | application/json | false
 | **DOMAIN** | API domain | string | localhost | true
 | FACEBOOK_CONSUMER_ID | Facebook app ID | string | / | false
