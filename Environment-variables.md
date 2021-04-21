@@ -1,6 +1,8 @@
 
 | Key          | Description | Type    | Default     | Required |
 | ------------ | ----------- | ----------- | ----------- | ---------- |
+| **ACCESS_TOKEN_SECRET** | Access token pass phrase | string | / | true
+| ACCESS_TOKEN_DURATION | Access token duration in minutes | number | 120960 | false
 | API_VERSION  | Current version of your API | string | v1 | false
 | **AUTHORIZED**   | Allowed client hosts | string | / | true
 | CDN | Content Delivery Network URL | string | / | false
@@ -12,8 +14,6 @@
 | GITHUB_CONSUMER_SECRET | Github app secret | string | / | false
 | GOOGLE_CONSUMER_ID | Google app ID | string | / | false
 | GOOGLE_CONSUMER_SECRET | Google app secret | string | / | false
-| JWT_EXPIRATION_MINUTES   | JWT lifetime (minutes) | number | 120960 | false
-| **JWT_SECRET**   | JWT secret passphrase | string | / | true
 | LINKEDIN_CONSUMER_ID | Linkedin app ID | string | / | false
 | LINKEDIN_CONSUMER_SECRET | Linkedin app secret | string | / | false
 | LOGS_PATH    | Logs directory path | string | logs | false
@@ -22,6 +22,7 @@
 | MEMORY_CACHE_DURATION | Cache lifetime duration (ms) | number | 5000 | false
 | **PORT**         | Listened application port | number | / | true
 | REFRESH_TOKEN_DURATION | Refresh token duration | number | 30 | false
+| **REFRESH_TOKEN_SECRET** | Refresh token pass phrase | string | / | true
 | REFRESH_TOKEN_UNIT | Refresh token duration unit | string | days | false
 | RESIZE_IS_ACTIVE | Images resizing activated | boolean | 1 | false
 | RESIZE_PATH_MASTER | Images directory name | string | master-copy | false
