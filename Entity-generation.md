@@ -4,6 +4,20 @@ The boilerplate provides [rsgen](https://github.com/konfer-be/rsgen), a small cl
 
 Obviously to gain a little bit of time with repetitive and boring tasks. 🕐 😎 
 
+So, you can generate:
+
+- Controller
+- Routes
+- Repository
+- Model
+- Validations
+- Subscriber
+- Query string interface
+- Request interface
+- Business service and data-layer service (resource only)
+- E2e tests
+- Fixtures
+
 ## > How to ?
 
 Open your terminal and go to **the root** of your project:
